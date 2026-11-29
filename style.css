@@ -381,6 +381,10 @@ section h2 {
     border-left-color: var(--logo-yellow);
 }
 
+#phonics-lab-card {
+    border-left-color: var(--logo-teal);
+}
+
 .event-date {
     text-align: center;
     min-width: 90px;
